@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios Rivera - Taller Mecánico Los Ángeles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Servicios Rivera</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="inicio" class="hero">
+        <h2>Tu Taller Mecánico de Confianza en Los Ángeles</h2>
+        <p>Más de [X] años de experiencia</p>
+        <a href="#contacto" class="btn">Agenda tu Hora</a>
+    </section>
+    
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicios-grid">
+            <div class="servicio">
+                <h3>Mantención Preventiva</h3>
+                <p>Revisa tu vehículo periódicamente</p>
+            </div>
+            <div class="servicio">
+                <h3>Reparación de Frenos</h3>
+                <p>Sistema de frenos completo</p>
+            </div>
+            <!-- Agregar más servicios -->
+        </div>
+    </section>
+    
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p><strong>Dirección:</strong> Valdivia 874, Los Ángeles, Bío Bío</p>
+        <p><strong>Teléfono:</strong> (43) 231 9919</p>
+        <p><strong>Horario:</strong> Lunes a Viernes hasta las 19:00 hrs</p>
+        <a href="https://wa.me/56432319919" class="btn-whatsapp">WhatsApp</a>
+    </section>
+</body>
+</html>
